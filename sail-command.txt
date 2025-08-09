@@ -1,0 +1,5 @@
+# Add this to your terminal to just use to shorten the "vendor/bin/sail" into just "sail artisan <command>"
+alias sail='sh $([ -f sail ] && echo sail || echo vendor/bin/sail)'
+
+# using Xdebug we can test it
+sail php artisan test --coverage --min=95
